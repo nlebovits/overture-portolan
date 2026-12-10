@@ -18,6 +18,7 @@ TESTS = [
     "test_upstream_alive.py",
     "test_stac_valid.py",
     "test_conformance.py",
+    "test_gers_registry.py",
 ]
 
 failed = []
