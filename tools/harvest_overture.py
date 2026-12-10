@@ -13,6 +13,9 @@ file and downloads none of the data. It supplies the facts this catalog states
 about the upstream: row counts, row-group sizes, the GeoParquet version, and
 the covering bbox column that makes spatial pruning work.
 
+The harvest also lists the GERS registry and reads its footers. See
+tools/gers_registry.py. It fails when the registry belongs to another release.
+
 The same walk writes sources/fingerprint.json. The sync workflow diffs against
 it and fails when a column, a collection, or a licence changes, so a human
 reviews what moved before the catalog follows.
@@ -33,6 +36,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from typing import Any
 
+import gers_registry
 import pyarrow.fs as pafs
 import pyarrow.parquet as pq
 
@@ -100,6 +104,49 @@ def harvest_item(s3: pafs.S3FileSystem, url: str) -> dict[str, Any]:
     }
     record.update(footer(s3, href))
     return record
+
+
+def column_range(meta: pq.FileMetaData, name: str) -> tuple[str, str]:
+    """The min and max of one column over every row group of a footer."""
+    names = [meta.schema.column(i).path for i in range(meta.num_columns)]
+    index = names.index(name)
+    stats = [
+        meta.row_group(g).column(index).statistics for g in range(meta.num_row_groups)
+    ]
+    if not stats or any(s is None or not s.has_min_max for s in stats):
+        raise ValueError(f"column {name} has a row group with no min and max")
+    return min(s.min for s in stats), max(s.max for s in stats)
+
+
+def harvest_registry(
+    s3: pafs.S3FileSystem, release: str, workers: int
+) -> dict[str, Any]:
+    """The registry keys, checked against `release` from their footers."""
+
+    def stats(key: str) -> dict[str, Any]:
+        handle = pq.ParquetFile(s3.open_input_file(f"{PARQUET_BUCKET}/{key}"))
+        meta = handle.metadata
+        return {
+            "key": key,
+            "id": column_range(meta, "id"),
+            "last_seen": column_range(meta, "last_seen"),
+        }
+
+    base = f"https://{PARQUET_BUCKET}.s3.us-west-2.amazonaws.com"
+    keys = gers_registry.list_keys(base)
+    try:
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            files = list(pool.map(stats, keys))
+        gers_registry.check(files, release)
+    except ValueError as exc:
+        sys.exit(f"GERS registry refused: {exc}")
+    return {
+        "release": release,
+        "part_base": f"{base}/release/{release}/",
+        "files": [
+            {"href": f"{base}/{k}", "s3": f"s3://{PARQUET_BUCKET}/{k}"} for k in keys
+        ],
+    }
 
 
 def harvest_collection(
@@ -177,6 +224,12 @@ def main() -> int:
         "docs_url": DOCS_URL,
         "collections": collections,
     }
+    if collections.keys() & gers_registry.COLLECTIONS:
+        upstream["registry"] = harvest_registry(s3, release, args.workers)
+        print(
+            f"  registry: {len(upstream['registry']['files'])} files",
+            file=sys.stderr,
+        )
     Path(args.out).write_text(json.dumps(upstream, indent=2, sort_keys=True) + "\n")
 
     fingerprint = {

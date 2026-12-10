@@ -3,6 +3,7 @@
   "stac_version": "1.1.0",
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
   ],
@@ -935,6 +936,83 @@
         "style"
       ],
       "title": "Single colour"
+    },
+    "gers-registry": {
+      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00000-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "id-index",
+        "metadata"
+      ],
+      "title": "Overture GERS registry",
+      "description": "Overture's GERS registry for release 2026-11-18.0, sorted by `id` across the files in `id_index:files`. The `path` of a row, after `id_index:part_base`, is the `data` href of the part that holds the feature. `path` is null when the id is not in this release.",
+      "alternate": {
+        "s3": {
+          "href": "s3://overturemaps-us-west-2/registry/part-00000-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+          "title": "S3, us-west-2, no credentials needed"
+        }
+      },
+      "id_index:shape": "registry",
+      "id_index:column": "id",
+      "id_index:files": [
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00000-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00001-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00002-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00003-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00004-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00005-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00006-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00007-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00008-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00009-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00010-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00011-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00012-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00013-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00014-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00015-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00016-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00017-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00018-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00019-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00020-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00021-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00022-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00023-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00024-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00025-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00026-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00027-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00028-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00029-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00030-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00031-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00032-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00033-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00034-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00035-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00036-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00037-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00038-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00039-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00040-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00041-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00042-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00043-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00044-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00045-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00046-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00047-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00048-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet",
+        "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/registry/part-00049-dffa15e2-c540-4f01-82a6-ab4791c45dc0-c000.zstd.parquet"
+      ],
+      "id_index:part": "path",
+      "id_index:part_base": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/",
+      "id_index:bbox": "bbox",
+      "id_index:release": {
+        "column": "last_seen",
+        "value": "2026-11-18.0"
+      }
     }
   },
   "links": [

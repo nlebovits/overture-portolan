@@ -31,6 +31,8 @@ import sys
 from pathlib import Path
 from typing import Any
 
+import gers_registry
+
 import docs
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -110,7 +112,11 @@ def table_columns(
 
 
 def build_collection(
-    key: str, record: dict[str, Any], meanings: dict[str, Any], release: str
+    key: str,
+    record: dict[str, Any],
+    meanings: dict[str, Any],
+    release: str,
+    registry: dict[str, Any] | None,
 ) -> Path:
     theme = record["theme"]
     type_name = key.split("/", 1)[1]
@@ -236,6 +242,9 @@ def build_collection(
 
     if single:
         collection["assets"]["data"] = data_asset(record["items"][0])
+    if key in gers_registry.COLLECTIONS:
+        collection["assets"]["gers-registry"] = registry_asset(registry, release)
+    if single or key in gers_registry.COLLECTIONS:
         collection["stac_extensions"] = sorted(
             [*collection["stac_extensions"], ALTERNATE_EXT]
         )
@@ -372,6 +381,46 @@ def data_asset(item: dict[str, Any]) -> dict[str, Any]:
                 "title": "S3, us-west-2, no credentials needed",
             }
         },
+    }
+
+
+def registry_asset(registry: dict[str, Any] | None, release: str) -> dict[str, Any]:
+    """The `gers-registry` asset, from the registry that the harvest checked.
+
+    The registry is plain Parquet, not GeoParquet, so the asset has no `data`
+    role and the weekly data pass does not read it. It carries no `file:size`
+    or `file:checksum`, for the same reason as `data_asset`.
+    """
+    if not registry or registry.get("release") != release:
+        sys.exit(
+            f"no GERS registry for release {release} in sources/upstream.json. "
+            "Run tools/harvest_overture.py again."
+        )
+    first = registry["files"][0]
+    return {
+        "href": first["href"],
+        "type": PARQUET_TYPE,
+        "roles": ["id-index", "metadata"],
+        "title": "Overture GERS registry",
+        "description": (
+            f"Overture's GERS registry for release {release}, sorted by `id` "
+            "across the files in `id_index:files`. The `path` of a row, after "
+            "`id_index:part_base`, is the `data` href of the part that holds "
+            "the feature. `path` is null when the id is not in this release."
+        ),
+        "alternate": {
+            "s3": {
+                "href": first["s3"],
+                "title": "S3, us-west-2, no credentials needed",
+            }
+        },
+        "id_index:shape": "registry",
+        "id_index:column": "id",
+        "id_index:files": [entry["href"] for entry in registry["files"]],
+        "id_index:part": "path",
+        "id_index:part_base": registry["part_base"],
+        "id_index:bbox": "bbox",
+        "id_index:release": {"column": "last_seen", "value": release},
     }
 
 
@@ -565,7 +614,9 @@ def main() -> int:
     for key, record in sorted(selected.items()):
         theme = record["theme"]
         meanings = columns["collections"].get(key, {})
-        directory = build_collection(key, record, meanings, release)
+        directory = build_collection(
+            key, record, meanings, release, upstream.get("registry")
+        )
         by_theme.setdefault(theme, []).append(key.split("/", 1)[1])
         print(
             f"  {key}: {len(record['items'])} items -> {directory.relative_to(ROOT)}",
