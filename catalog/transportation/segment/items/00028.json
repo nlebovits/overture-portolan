@@ -8,7 +8,7 @@
   "collection": "segment",
   "bbox": [
     -87.25495910644531,
-    40.56131362915039,
+    40.7053108215332,
     -76.01883697509766,
     42.94930648803711
   ],
@@ -17,11 +17,11 @@
       [
         [
           -87.25495910644531,
-          40.56131362915039
+          40.7053108215332
         ],
         [
           -76.01883697509766,
-          40.56131362915039
+          40.7053108215332
         ],
         [
           -76.01883697509766,
@@ -33,19 +33,19 @@
         ],
         [
           -87.25495910644531,
-          40.56131362915039
+          40.7053108215332
         ]
       ]
     ],
     "type": "Polygon"
   },
   "properties": {
-    "datetime": "2026-11-18T00:00:00Z",
-    "table:row_count": 2758337
+    "datetime": "2026-12-16T00:00:00Z",
+    "table:row_count": 2786626
   },
   "assets": {
     "data": {
-      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00028-012786fa-adfe-50ec-8549-5e66de4a039b-c000.zstd.parquet",
+      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-12-16.0/theme=transportation/type=segment/part-00028-25425a52-63df-5ba8-836e-7edf11060aba-c000.zstd.parquet",
       "type": "application/vnd.apache.parquet",
       "roles": [
         "data"
@@ -53,7 +53,7 @@
       "title": "GeoParquet part 00028",
       "alternate": {
         "s3": {
-          "href": "s3://overturemaps-us-west-2/release/2026-11-18.0/theme=transportation/type=segment/part-00028-012786fa-adfe-50ec-8549-5e66de4a039b-c000.zstd.parquet",
+          "href": "s3://overturemaps-us-west-2/release/2026-12-16.0/theme=transportation/type=segment/part-00028-25425a52-63df-5ba8-836e-7edf11060aba-c000.zstd.parquet",
           "title": "S3, us-west-2, no credentials needed"
         }
       }

@@ -7,32 +7,32 @@
   "id": "00004",
   "collection": "place",
   "bbox": [
-    -74.86402130126953,
+    -75.1102523803711,
     -84.92832946777344,
-    4.5,
-    -19.00931167602539
+    4.328412055969238,
+    -17.786060333251953
   ],
   "geometry": {
     "coordinates": [
       [
         [
-          -74.86402130126953,
+          -75.1102523803711,
           -84.92832946777344
         ],
         [
-          4.5,
+          4.328412055969238,
           -84.92832946777344
         ],
         [
-          4.5,
-          -19.00931167602539
+          4.328412055969238,
+          -17.786060333251953
         ],
         [
-          -74.86402130126953,
-          -19.00931167602539
+          -75.1102523803711,
+          -17.786060333251953
         ],
         [
-          -74.86402130126953,
+          -75.1102523803711,
           -84.92832946777344
         ]
       ]
@@ -40,12 +40,12 @@
     "type": "Polygon"
   },
   "properties": {
-    "datetime": "2026-11-18T00:00:00Z",
-    "table:row_count": 5734648
+    "datetime": "2026-12-16T00:00:00Z",
+    "table:row_count": 6212293
   },
   "assets": {
     "data": {
-      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=places/type=place/part-00004-cd979973-cf92-5383-bf70-42e3e01e8386-c000.zstd.parquet",
+      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-12-16.0/theme=places/type=place/part-00004-3e8cb3a2-d543-574c-9e99-6d1fd1952796-c000.zstd.parquet",
       "type": "application/vnd.apache.parquet",
       "roles": [
         "data"
@@ -53,7 +53,7 @@
       "title": "GeoParquet part 00004",
       "alternate": {
         "s3": {
-          "href": "s3://overturemaps-us-west-2/release/2026-11-18.0/theme=places/type=place/part-00004-cd979973-cf92-5383-bf70-42e3e01e8386-c000.zstd.parquet",
+          "href": "s3://overturemaps-us-west-2/release/2026-12-16.0/theme=places/type=place/part-00004-3e8cb3a2-d543-574c-9e99-6d1fd1952796-c000.zstd.parquet",
           "title": "S3, us-west-2, no credentials needed"
         }
       }

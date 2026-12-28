@@ -1,6 +1,6 @@
 # AGENTS.md — Base
 
-The Overture Maps `base` theme, release `2026-11-18.0`.
+The Overture Maps `base` theme, release `2026-12-16.0`.
 
 Collections here:
 

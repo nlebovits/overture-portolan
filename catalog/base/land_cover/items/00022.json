@@ -7,32 +7,32 @@
   "id": "00022",
   "collection": "land_cover",
   "bbox": [
-    -127.79000854492188,
+    -127.92194366455078,
     64.10221099853516,
-    -110.03445434570312,
+    -110.03887176513672,
     68.07296752929688
   ],
   "geometry": {
     "coordinates": [
       [
         [
-          -127.79000854492188,
+          -127.92194366455078,
           64.10221099853516
         ],
         [
-          -110.03445434570312,
+          -110.03887176513672,
           64.10221099853516
         ],
         [
-          -110.03445434570312,
+          -110.03887176513672,
           68.07296752929688
         ],
         [
-          -127.79000854492188,
+          -127.92194366455078,
           68.07296752929688
         ],
         [
-          -127.79000854492188,
+          -127.92194366455078,
           64.10221099853516
         ]
       ]
@@ -40,12 +40,12 @@
     "type": "Polygon"
   },
   "properties": {
-    "datetime": "2026-11-18T00:00:00Z",
-    "table:row_count": 958982
+    "datetime": "2026-12-16T00:00:00Z",
+    "table:row_count": 962910
   },
   "assets": {
     "data": {
-      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=base/type=land_cover/part-00022-02b7a84a-409e-5b34-87e8-150c5227971a-c000.zstd.parquet",
+      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-12-16.0/theme=base/type=land_cover/part-00022-b512374f-8903-5817-8460-d90ea799882c-c000.zstd.parquet",
       "type": "application/vnd.apache.parquet",
       "roles": [
         "data"
@@ -53,7 +53,7 @@
       "title": "GeoParquet part 00022",
       "alternate": {
         "s3": {
-          "href": "s3://overturemaps-us-west-2/release/2026-11-18.0/theme=base/type=land_cover/part-00022-02b7a84a-409e-5b34-87e8-150c5227971a-c000.zstd.parquet",
+          "href": "s3://overturemaps-us-west-2/release/2026-12-16.0/theme=base/type=land_cover/part-00022-b512374f-8903-5817-8460-d90ea799882c-c000.zstd.parquet",
           "title": "S3, us-west-2, no credentials needed"
         }
       }

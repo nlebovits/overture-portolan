@@ -7,7 +7,7 @@
   "id": "00029",
   "collection": "land_use",
   "bbox": [
-    27.88111114501953,
+    27.09145736694336,
     43.26407241821289,
     59.57807159423828,
     80.82788848876953
@@ -16,7 +16,7 @@
     "coordinates": [
       [
         [
-          27.88111114501953,
+          27.09145736694336,
           43.26407241821289
         ],
         [
@@ -28,11 +28,11 @@
           80.82788848876953
         ],
         [
-          27.88111114501953,
+          27.09145736694336,
           80.82788848876953
         ],
         [
-          27.88111114501953,
+          27.09145736694336,
           43.26407241821289
         ]
       ]
@@ -40,12 +40,12 @@
     "type": "Polygon"
   },
   "properties": {
-    "datetime": "2026-11-18T00:00:00Z",
-    "table:row_count": 1792586
+    "datetime": "2026-12-16T00:00:00Z",
+    "table:row_count": 1799076
   },
   "assets": {
     "data": {
-      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=base/type=land_use/part-00029-d5f06433-048e-502c-a753-b35f1894c453-c000.zstd.parquet",
+      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-12-16.0/theme=base/type=land_use/part-00029-9d7de5c7-7826-55f5-9b75-9579fe09378e-c000.zstd.parquet",
       "type": "application/vnd.apache.parquet",
       "roles": [
         "data"
@@ -53,7 +53,7 @@
       "title": "GeoParquet part 00029",
       "alternate": {
         "s3": {
-          "href": "s3://overturemaps-us-west-2/release/2026-11-18.0/theme=base/type=land_use/part-00029-d5f06433-048e-502c-a753-b35f1894c453-c000.zstd.parquet",
+          "href": "s3://overturemaps-us-west-2/release/2026-12-16.0/theme=base/type=land_use/part-00029-9d7de5c7-7826-55f5-9b75-9579fe09378e-c000.zstd.parquet",
           "title": "S3, us-west-2, no credentials needed"
         }
       }

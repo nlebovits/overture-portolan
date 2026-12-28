@@ -62,9 +62,9 @@
         ],
         [
           16.333520889282227,
-          -50.21872329711914,
-          77.8495101928711,
-          54.717041015625
+          -47.17884063720703,
+          63.33327102661133,
+          52.81937789916992
         ],
         [
           20.16356658935547,
@@ -73,7 +73,7 @@
           82.05862426757812
         ],
         [
-          66.71943664550781,
+          39.41386413574219,
           -55.322818756103516,
           180.0,
           35.67293167114258
@@ -95,7 +95,7 @@
       ]
     }
   },
-  "updated": "2026-11-18T00:00:00Z",
+  "updated": "2026-12-16T00:00:00Z",
   "table:columns": [
     {
       "name": "id",
@@ -155,7 +155,7 @@
   ],
   "assets": {
     "visual": {
-      "href": "https://overturemaps-extras-us-west-2.s3.us-west-2.amazonaws.com/tiles/2026-11-18.0/divisions.pmtiles",
+      "href": "https://overturemaps-extras-us-west-2.s3.us-west-2.amazonaws.com/tiles/2026-12-16.0/divisions.pmtiles",
       "type": "application/vnd.pmtiles",
       "roles": [
         "visual"
@@ -222,13 +222,13 @@
     },
     {
       "rel": "canonical",
-      "href": "https://stac.overturemaps.org/2026-11-18.0/divisions/division_area/collection.json",
+      "href": "https://stac.overturemaps.org/2026-12-16.0/divisions/division_area/collection.json",
       "type": "application/json",
       "title": "Overture STAC collection"
     },
     {
       "rel": "pmtiles",
-      "href": "https://overturemaps-extras-us-west-2.s3.us-west-2.amazonaws.com/tiles/2026-11-18.0/divisions.pmtiles",
+      "href": "https://overturemaps-extras-us-west-2.s3.us-west-2.amazonaws.com/tiles/2026-12-16.0/divisions.pmtiles",
       "type": "application/vnd.pmtiles",
       "title": "Overture divisions vector tiles",
       "pmtiles:layers": [
@@ -239,49 +239,49 @@
       "rel": "item",
       "href": "./items/00000.json",
       "type": "application/geo+json",
-      "title": "Part 00000, 141,154 rows"
+      "title": "Part 00000, 143,039 rows"
     },
     {
       "rel": "item",
       "href": "./items/00001.json",
       "type": "application/geo+json",
-      "title": "Part 00001, 135,670 rows"
+      "title": "Part 00001, 131,846 rows"
     },
     {
       "rel": "item",
       "href": "./items/00002.json",
       "type": "application/geo+json",
-      "title": "Part 00002, 135,276 rows"
+      "title": "Part 00002, 141,129 rows"
     },
     {
       "rel": "item",
       "href": "./items/00003.json",
       "type": "application/geo+json",
-      "title": "Part 00003, 141,157 rows"
+      "title": "Part 00003, 137,447 rows"
     },
     {
       "rel": "item",
       "href": "./items/00004.json",
       "type": "application/geo+json",
-      "title": "Part 00004, 130,006 rows"
+      "title": "Part 00004, 127,664 rows"
     },
     {
       "rel": "item",
       "href": "./items/00005.json",
       "type": "application/geo+json",
-      "title": "Part 00005, 140,186 rows"
+      "title": "Part 00005, 132,817 rows"
     },
     {
       "rel": "item",
       "href": "./items/00006.json",
       "type": "application/geo+json",
-      "title": "Part 00006, 137,203 rows"
+      "title": "Part 00006, 138,007 rows"
     },
     {
       "rel": "item",
       "href": "./items/00007.json",
       "type": "application/geo+json",
-      "title": "Part 00007, 127,267 rows"
+      "title": "Part 00007, 135,970 rows"
     }
   ]
 }

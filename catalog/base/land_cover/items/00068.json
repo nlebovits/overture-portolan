@@ -7,8 +7,8 @@
   "id": "00068",
   "collection": "land_cover",
   "bbox": [
-    19.811891555786133,
-    -14.25782585144043,
+    20.387088775634766,
+    -17.276166915893555,
     31.67911720275879,
     -7.735856056213379
   ],
@@ -16,36 +16,36 @@
     "coordinates": [
       [
         [
-          19.811891555786133,
-          -14.25782585144043
+          20.387088775634766,
+          -17.276166915893555
         ],
         [
           31.67911720275879,
-          -14.25782585144043
+          -17.276166915893555
         ],
         [
           31.67911720275879,
           -7.735856056213379
         ],
         [
-          19.811891555786133,
+          20.387088775634766,
           -7.735856056213379
         ],
         [
-          19.811891555786133,
-          -14.25782585144043
+          20.387088775634766,
+          -17.276166915893555
         ]
       ]
     ],
     "type": "Polygon"
   },
   "properties": {
-    "datetime": "2026-11-18T00:00:00Z",
-    "table:row_count": 976499
+    "datetime": "2026-12-16T00:00:00Z",
+    "table:row_count": 980760
   },
   "assets": {
     "data": {
-      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=base/type=land_cover/part-00068-37a2ac73-294d-54f8-9e7c-2882ac0abe18-c000.zstd.parquet",
+      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-12-16.0/theme=base/type=land_cover/part-00068-0be01407-98bf-5ad0-a744-9ba82a9810be-c000.zstd.parquet",
       "type": "application/vnd.apache.parquet",
       "roles": [
         "data"
@@ -53,7 +53,7 @@
       "title": "GeoParquet part 00068",
       "alternate": {
         "s3": {
-          "href": "s3://overturemaps-us-west-2/release/2026-11-18.0/theme=base/type=land_cover/part-00068-37a2ac73-294d-54f8-9e7c-2882ac0abe18-c000.zstd.parquet",
+          "href": "s3://overturemaps-us-west-2/release/2026-12-16.0/theme=base/type=land_cover/part-00068-0be01407-98bf-5ad0-a744-9ba82a9810be-c000.zstd.parquet",
           "title": "S3, us-west-2, no credentials needed"
         }
       }

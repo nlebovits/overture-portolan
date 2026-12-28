@@ -44,21 +44,21 @@
         ],
         [
           -120.45266723632812,
-          29.16320037841797,
-          -78.87743377685547,
+          29.359710693359375,
+          -78.7945556640625,
           34.077693939208984
         ],
         [
           -123.82767486572266,
-          33.529266357421875,
-          -95.49053192138672,
+          33.56771469116211,
+          -94.99935913085938,
           40.014732360839844
         ],
         [
-          -96.00064086914062,
+          -95.34782409667969,
           33.57328414916992,
-          -76.27079010009766,
-          39.518043518066406
+          -76.96070098876953,
+          39.603118896484375
         ],
         [
           -79.36528015136719,
@@ -69,20 +69,20 @@
         [
           -83.87913513183594,
           -90.0,
-          -7.727422714233398,
-          -20.642301559448242
+          -6.942702770233154,
+          -19.99949836730957
         ],
         [
           -84.95209503173828,
-          -21.00050163269043,
+          -20.720928192138672,
           -40.99946594238281,
           39.55952072143555
         ],
         [
           -41.43330001831055,
-          -21.00050163269043,
-          -7.506153106689453,
-          39.727256774902344
+          -20.352083206176758,
+          -2.1265664100646973,
+          39.82326889038086
         ],
         [
           -180.0,
@@ -97,10 +97,10 @@
           79.38713073730469
         ],
         [
-          -105.05878448486328,
+          -105.04083251953125,
           38.99949645996094,
-          -85.99932098388672,
-          43.093387603759766
+          -85.49952697753906,
+          43.1653938293457
         ],
         [
           -106.11445617675781,
@@ -109,10 +109,10 @@
           82.233154296875
         ],
         [
-          -86.41661834716797,
+          -86.00070190429688,
           37.8741455078125,
-          -73.57511138916016,
-          43.3011474609375
+          -73.53443145751953,
+          44.06863784790039
         ],
         [
           -91.90878295898438,
@@ -145,7 +145,7 @@
           43.790428161621094
         ],
         [
-          -8.000689506530762,
+          -7.190560817718506,
           41.99949645996094,
           4.935264587402344,
           47.51240158081055
@@ -158,51 +158,51 @@
         ],
         [
           -5.151290416717529,
-          45.65947341918945,
+          45.59777069091797,
           2.0968031883239746,
-          49.7377815246582
+          49.72801208496094
         ],
         [
           1.9779436588287354,
-          45.675384521484375,
+          45.665592193603516,
           6.000755310058594,
-          49.49272918701172
+          49.321128845214844
         ],
         [
-          5.494694232940674,
-          45.619319915771484,
+          5.476517200469971,
+          45.65781021118164,
+          8.3622465133667,
+          49.3029670715332
+        ],
+        [
+          7.563713073730469,
+          45.59004211425781,
           9.690740585327148,
-          47.573482513427734
+          49.349674224853516
         ],
         [
-          5.548830986022949,
-          46.99949264526367,
-          9.467290878295898,
-          49.58576965332031
+          -6.4556379318237305,
+          48.954925537109375,
+          0.45778870582580566,
+          52.129234313964844
         ],
         [
-          -8.00080394744873,
+          -0.0008031940669752657,
           48.99949264526367,
-          1.0008032321929932,
-          52.136497497558594
+          5.0582685470581055,
+          52.09243392944336
         ],
         [
-          0.4684546887874603,
-          48.99949264526367,
-          5.140928745269775,
-          52.14182662963867
-        ],
-        [
-          4.925888538360596,
+          4.842415809631348,
           48.99949264526367,
           7.0008039474487305,
-          52.127357482910156
+          52.0755729675293
         ],
         [
-          6.669371128082275,
+          6.814957141876221,
           48.99949264526367,
           9.51141357421875,
-          52.136661529541016
+          52.077083587646484
         ],
         [
           -179.14785766601562,
@@ -214,17 +214,17 @@
           4.668335914611816,
           51.99949264526367,
           9.249529838562012,
-          53.7199821472168
+          53.55350112915039
         ],
         [
-          -8.000883102416992,
+          -7.24627161026001,
           49.95869064331055,
           9.267125129699707,
           58.67208480834961
         ],
         [
           -180.0,
-          55.28886413574219,
+          54.99949264526367,
           180.0,
           71.5881576538086
         ],
@@ -236,9 +236,9 @@
         ],
         [
           8.60421085357666,
-          3.616518020629883,
-          31.844072341918945,
-          40.47502136230469
+          3.831284284591675,
+          31.46156883239746,
+          40.725669860839844
         ],
         [
           7.288609981536865,
@@ -249,8 +249,8 @@
         [
           13.427571296691895,
           36.38533401489258,
-          31.450523376464844,
-          45.90891647338867
+          31.00067138671875,
+          46.09228515625
         ],
         [
           5.0455732345581055,
@@ -260,48 +260,48 @@
         ],
         [
           10.99924373626709,
-          43.86244583129883,
-          14.761514663696289,
+          43.98444747924805,
+          14.329076766967773,
           49.00050735473633
         ],
         [
-          13.608184814453125,
-          43.8133430480957,
+          13.573681831359863,
+          43.9677619934082,
           17.000755310058594,
           49.00050735473633
         ],
         [
-          13.66149616241455,
-          41.79999923706055,
-          31.404645919799805,
+          16.432798385620117,
+          43.3990592956543,
+          31.000755310058594,
           50.758636474609375
         ],
         [
           30.618858337402344,
           -90.0,
-          107.19164276123047,
-          7.243865489959717
+          107.05729675292969,
+          8.000500679016113
         ],
         [
-          30.999427795410156,
+          30.675382614135742,
           5.918674468994141,
-          107.40955352783203,
+          107.20733642578125,
           32.1542854309082
         ],
         [
-          30.687671661376953,
+          30.368040084838867,
           27.724136352539062,
           49.4635124206543,
           49.00050735473633
         ],
         [
-          45.86729431152344,
+          44.76189422607422,
           26.863296508789062,
-          107.27383422851562,
+          107.0007553100586,
           52.30487823486328
         ],
         [
-          106.94270324707031,
+          106.83793640136719,
           -90.0,
           180.0,
           -34.39339065551758
@@ -310,23 +310,23 @@
           105.20953369140625,
           -37.8222541809082,
           180.0,
-          -5.325931549072266
+          3.4075968265533447
         ],
         [
           103.75761413574219,
-          -6.498473167419434,
-          129.58473205566406,
+          -4.177910327911377,
+          126.74100494384766,
           49.00050735473633
         ],
         [
-          123.9232177734375,
-          -10.701692581176758,
-          177.3539581298828,
+          124.65015411376953,
+          -0.9141975045204163,
+          173.92572021484375,
           51.50116729736328
         ],
         [
           8.902050018310547,
-          48.5517578125,
+          48.70892333984375,
           12.105607032775879,
           53.00050735473633
         ],
@@ -338,7 +338,7 @@
         ],
         [
           13.24220085144043,
-          48.540283203125,
+          48.612640380859375,
           17.5177001953125,
           53.00050735473633
         ],
@@ -350,61 +350,61 @@
         ],
         [
           8.074393272399902,
-          52.68655776977539,
-          13.000930786132812,
+          52.71884536743164,
+          12.639849662780762,
           58.00050735473633
         ],
         [
-          12.27829647064209,
-          52.69281768798828,
+          11.999069213867188,
+          52.727516174316406,
           20.4958438873291,
           58.00050735473633
         ],
         [
-          8.853571891784668,
-          57.352596282958984,
+          8.5172119140625,
+          57.59043884277344,
           20.472503662109375,
-          62.36365509033203
+          63.00050735473633
         ],
         [
-          8.5172119140625,
-          61.99949264526367,
+          8.998878479003906,
+          62.466796875,
           22.146339416503906,
           80.82901000976562
         ],
         [
           19.999135971069336,
-          48.458866119384766,
+          48.50515365600586,
           22.584033966064453,
-          55.18766784667969
+          55.467227935791016
         ],
         [
           21.999135971069336,
-          47.724361419677734,
-          31.58903694152832,
-          55.18136215209961
+          48.455623626708984,
+          31.407262802124023,
+          55.47334671020508
         ],
         [
-          20.429607391357422,
+          20.407697677612305,
           54.99949264526367,
-          31.645761489868164,
-          61.00050735473633
+          31.29095458984375,
+          61.044734954833984
         ],
         [
           17.711456298828125,
-          60.67338943481445,
-          31.799333572387695,
+          60.878360748291016,
+          31.498638153076172,
           80.82901000976562
         ],
         [
           29.75836181640625,
-          48.3581428527832,
-          50.12733840942383,
+          48.70688247680664,
+          50.05011749267578,
           56.69141387939453
         ],
         [
-          30.998571395874023,
-          55.56936264038086,
+          30.940673828125,
+          55.61091995239258,
           51.8023681640625,
           80.94965362548828
         ],
@@ -431,7 +431,7 @@
       ]
     }
   },
-  "updated": "2026-11-18T00:00:00Z",
+  "updated": "2026-12-16T00:00:00Z",
   "table:columns": [
     {
       "name": "id",
@@ -487,7 +487,7 @@
   ],
   "assets": {
     "visual": {
-      "href": "https://overturemaps-extras-us-west-2.s3.us-west-2.amazonaws.com/tiles/2026-11-18.0/base.pmtiles",
+      "href": "https://overturemaps-extras-us-west-2.s3.us-west-2.amazonaws.com/tiles/2026-12-16.0/base.pmtiles",
       "type": "application/vnd.pmtiles",
       "roles": [
         "visual"
@@ -562,13 +562,13 @@
     },
     {
       "rel": "canonical",
-      "href": "https://stac.overturemaps.org/2026-11-18.0/base/land/collection.json",
+      "href": "https://stac.overturemaps.org/2026-12-16.0/base/land/collection.json",
       "type": "application/json",
       "title": "Overture STAC collection"
     },
     {
       "rel": "pmtiles",
-      "href": "https://overturemaps-extras-us-west-2.s3.us-west-2.amazonaws.com/tiles/2026-11-18.0/base.pmtiles",
+      "href": "https://overturemaps-extras-us-west-2.s3.us-west-2.amazonaws.com/tiles/2026-12-16.0/base.pmtiles",
       "type": "application/vnd.pmtiles",
       "title": "Overture base vector tiles",
       "pmtiles:layers": [
@@ -579,385 +579,385 @@
       "rel": "item",
       "href": "./items/00000.json",
       "type": "application/geo+json",
-      "title": "Part 00000, 1,200,820 rows"
+      "title": "Part 00000, 1,206,147 rows"
     },
     {
       "rel": "item",
       "href": "./items/00001.json",
       "type": "application/geo+json",
-      "title": "Part 00001, 1,192,102 rows"
+      "title": "Part 00001, 1,221,100 rows"
     },
     {
       "rel": "item",
       "href": "./items/00002.json",
       "type": "application/geo+json",
-      "title": "Part 00002, 1,192,450 rows"
+      "title": "Part 00002, 1,212,296 rows"
     },
     {
       "rel": "item",
       "href": "./items/00003.json",
       "type": "application/geo+json",
-      "title": "Part 00003, 1,191,022 rows"
+      "title": "Part 00003, 1,202,634 rows"
     },
     {
       "rel": "item",
       "href": "./items/00004.json",
       "type": "application/geo+json",
-      "title": "Part 00004, 1,157,392 rows"
+      "title": "Part 00004, 1,217,350 rows"
     },
     {
       "rel": "item",
       "href": "./items/00005.json",
       "type": "application/geo+json",
-      "title": "Part 00005, 1,172,684 rows"
+      "title": "Part 00005, 1,243,484 rows"
     },
     {
       "rel": "item",
       "href": "./items/00006.json",
       "type": "application/geo+json",
-      "title": "Part 00006, 1,191,325 rows"
+      "title": "Part 00006, 1,198,765 rows"
     },
     {
       "rel": "item",
       "href": "./items/00007.json",
       "type": "application/geo+json",
-      "title": "Part 00007, 1,197,408 rows"
+      "title": "Part 00007, 1,218,601 rows"
     },
     {
       "rel": "item",
       "href": "./items/00008.json",
       "type": "application/geo+json",
-      "title": "Part 00008, 1,199,329 rows"
+      "title": "Part 00008, 1,216,660 rows"
     },
     {
       "rel": "item",
       "href": "./items/00009.json",
       "type": "application/geo+json",
-      "title": "Part 00009, 1,210,832 rows"
+      "title": "Part 00009, 1,211,866 rows"
     },
     {
       "rel": "item",
       "href": "./items/00010.json",
       "type": "application/geo+json",
-      "title": "Part 00010, 1,213,419 rows"
+      "title": "Part 00010, 1,216,192 rows"
     },
     {
       "rel": "item",
       "href": "./items/00011.json",
       "type": "application/geo+json",
-      "title": "Part 00011, 1,200,706 rows"
+      "title": "Part 00011, 1,236,228 rows"
     },
     {
       "rel": "item",
       "href": "./items/00012.json",
       "type": "application/geo+json",
-      "title": "Part 00012, 1,225,285 rows"
+      "title": "Part 00012, 1,225,304 rows"
     },
     {
       "rel": "item",
       "href": "./items/00013.json",
       "type": "application/geo+json",
-      "title": "Part 00013, 1,213,951 rows"
+      "title": "Part 00013, 1,238,435 rows"
     },
     {
       "rel": "item",
       "href": "./items/00014.json",
       "type": "application/geo+json",
-      "title": "Part 00014, 1,207,756 rows"
+      "title": "Part 00014, 1,228,770 rows"
     },
     {
       "rel": "item",
       "href": "./items/00015.json",
       "type": "application/geo+json",
-      "title": "Part 00015, 1,202,250 rows"
+      "title": "Part 00015, 1,214,840 rows"
     },
     {
       "rel": "item",
       "href": "./items/00016.json",
       "type": "application/geo+json",
-      "title": "Part 00016, 1,262,618 rows"
+      "title": "Part 00016, 1,218,132 rows"
     },
     {
       "rel": "item",
       "href": "./items/00017.json",
       "type": "application/geo+json",
-      "title": "Part 00017, 1,267,978 rows"
+      "title": "Part 00017, 1,221,599 rows"
     },
     {
       "rel": "item",
       "href": "./items/00018.json",
       "type": "application/geo+json",
-      "title": "Part 00018, 1,253,777 rows"
+      "title": "Part 00018, 1,227,208 rows"
     },
     {
       "rel": "item",
       "href": "./items/00019.json",
       "type": "application/geo+json",
-      "title": "Part 00019, 1,230,793 rows"
+      "title": "Part 00019, 1,222,626 rows"
     },
     {
       "rel": "item",
       "href": "./items/00020.json",
       "type": "application/geo+json",
-      "title": "Part 00020, 1,222,651 rows"
+      "title": "Part 00020, 1,210,873 rows"
     },
     {
       "rel": "item",
       "href": "./items/00021.json",
       "type": "application/geo+json",
-      "title": "Part 00021, 1,258,042 rows"
+      "title": "Part 00021, 1,227,833 rows"
     },
     {
       "rel": "item",
       "href": "./items/00022.json",
       "type": "application/geo+json",
-      "title": "Part 00022, 1,227,491 rows"
+      "title": "Part 00022, 1,199,936 rows"
     },
     {
       "rel": "item",
       "href": "./items/00023.json",
       "type": "application/geo+json",
-      "title": "Part 00023, 1,237,009 rows"
+      "title": "Part 00023, 1,235,922 rows"
     },
     {
       "rel": "item",
       "href": "./items/00024.json",
       "type": "application/geo+json",
-      "title": "Part 00024, 1,239,427 rows"
+      "title": "Part 00024, 1,208,303 rows"
     },
     {
       "rel": "item",
       "href": "./items/00025.json",
       "type": "application/geo+json",
-      "title": "Part 00025, 1,235,290 rows"
+      "title": "Part 00025, 1,249,455 rows"
     },
     {
       "rel": "item",
       "href": "./items/00026.json",
       "type": "application/geo+json",
-      "title": "Part 00026, 1,212,370 rows"
+      "title": "Part 00026, 1,236,386 rows"
     },
     {
       "rel": "item",
       "href": "./items/00027.json",
       "type": "application/geo+json",
-      "title": "Part 00027, 1,218,336 rows"
+      "title": "Part 00027, 1,250,634 rows"
     },
     {
       "rel": "item",
       "href": "./items/00028.json",
       "type": "application/geo+json",
-      "title": "Part 00028, 1,198,755 rows"
+      "title": "Part 00028, 1,232,475 rows"
     },
     {
       "rel": "item",
       "href": "./items/00029.json",
       "type": "application/geo+json",
-      "title": "Part 00029, 1,204,916 rows"
+      "title": "Part 00029, 1,221,678 rows"
     },
     {
       "rel": "item",
       "href": "./items/00030.json",
       "type": "application/geo+json",
-      "title": "Part 00030, 1,209,390 rows"
+      "title": "Part 00030, 1,217,064 rows"
     },
     {
       "rel": "item",
       "href": "./items/00031.json",
       "type": "application/geo+json",
-      "title": "Part 00031, 1,204,248 rows"
+      "title": "Part 00031, 1,228,639 rows"
     },
     {
       "rel": "item",
       "href": "./items/00032.json",
       "type": "application/geo+json",
-      "title": "Part 00032, 1,215,881 rows"
+      "title": "Part 00032, 1,247,649 rows"
     },
     {
       "rel": "item",
       "href": "./items/00033.json",
       "type": "application/geo+json",
-      "title": "Part 00033, 1,220,280 rows"
+      "title": "Part 00033, 1,223,892 rows"
     },
     {
       "rel": "item",
       "href": "./items/00034.json",
       "type": "application/geo+json",
-      "title": "Part 00034, 1,226,032 rows"
+      "title": "Part 00034, 1,232,861 rows"
     },
     {
       "rel": "item",
       "href": "./items/00035.json",
       "type": "application/geo+json",
-      "title": "Part 00035, 1,204,105 rows"
+      "title": "Part 00035, 1,221,608 rows"
     },
     {
       "rel": "item",
       "href": "./items/00036.json",
       "type": "application/geo+json",
-      "title": "Part 00036, 1,222,157 rows"
+      "title": "Part 00036, 1,230,145 rows"
     },
     {
       "rel": "item",
       "href": "./items/00037.json",
       "type": "application/geo+json",
-      "title": "Part 00037, 1,234,456 rows"
+      "title": "Part 00037, 1,232,025 rows"
     },
     {
       "rel": "item",
       "href": "./items/00038.json",
       "type": "application/geo+json",
-      "title": "Part 00038, 1,225,830 rows"
+      "title": "Part 00038, 1,272,753 rows"
     },
     {
       "rel": "item",
       "href": "./items/00039.json",
       "type": "application/geo+json",
-      "title": "Part 00039, 1,194,979 rows"
+      "title": "Part 00039, 1,249,759 rows"
     },
     {
       "rel": "item",
       "href": "./items/00040.json",
       "type": "application/geo+json",
-      "title": "Part 00040, 1,176,436 rows"
+      "title": "Part 00040, 1,227,638 rows"
     },
     {
       "rel": "item",
       "href": "./items/00041.json",
       "type": "application/geo+json",
-      "title": "Part 00041, 1,195,071 rows"
+      "title": "Part 00041, 1,222,637 rows"
     },
     {
       "rel": "item",
       "href": "./items/00042.json",
       "type": "application/geo+json",
-      "title": "Part 00042, 1,183,796 rows"
+      "title": "Part 00042, 1,206,862 rows"
     },
     {
       "rel": "item",
       "href": "./items/00043.json",
       "type": "application/geo+json",
-      "title": "Part 00043, 1,192,231 rows"
+      "title": "Part 00043, 1,211,140 rows"
     },
     {
       "rel": "item",
       "href": "./items/00044.json",
       "type": "application/geo+json",
-      "title": "Part 00044, 1,165,317 rows"
+      "title": "Part 00044, 1,230,253 rows"
     },
     {
       "rel": "item",
       "href": "./items/00045.json",
       "type": "application/geo+json",
-      "title": "Part 00045, 1,181,094 rows"
+      "title": "Part 00045, 1,222,445 rows"
     },
     {
       "rel": "item",
       "href": "./items/00046.json",
       "type": "application/geo+json",
-      "title": "Part 00046, 1,202,162 rows"
+      "title": "Part 00046, 1,228,581 rows"
     },
     {
       "rel": "item",
       "href": "./items/00047.json",
       "type": "application/geo+json",
-      "title": "Part 00047, 1,180,747 rows"
+      "title": "Part 00047, 1,230,163 rows"
     },
     {
       "rel": "item",
       "href": "./items/00048.json",
       "type": "application/geo+json",
-      "title": "Part 00048, 1,221,983 rows"
+      "title": "Part 00048, 1,233,947 rows"
     },
     {
       "rel": "item",
       "href": "./items/00049.json",
       "type": "application/geo+json",
-      "title": "Part 00049, 1,223,870 rows"
+      "title": "Part 00049, 1,213,588 rows"
     },
     {
       "rel": "item",
       "href": "./items/00050.json",
       "type": "application/geo+json",
-      "title": "Part 00050, 1,238,955 rows"
+      "title": "Part 00050, 1,223,942 rows"
     },
     {
       "rel": "item",
       "href": "./items/00051.json",
       "type": "application/geo+json",
-      "title": "Part 00051, 1,230,788 rows"
+      "title": "Part 00051, 1,222,067 rows"
     },
     {
       "rel": "item",
       "href": "./items/00052.json",
       "type": "application/geo+json",
-      "title": "Part 00052, 1,216,831 rows"
+      "title": "Part 00052, 1,214,507 rows"
     },
     {
       "rel": "item",
       "href": "./items/00053.json",
       "type": "application/geo+json",
-      "title": "Part 00053, 1,192,193 rows"
+      "title": "Part 00053, 1,232,413 rows"
     },
     {
       "rel": "item",
       "href": "./items/00054.json",
       "type": "application/geo+json",
-      "title": "Part 00054, 1,210,305 rows"
+      "title": "Part 00054, 1,233,990 rows"
     },
     {
       "rel": "item",
       "href": "./items/00055.json",
       "type": "application/geo+json",
-      "title": "Part 00055, 1,204,357 rows"
+      "title": "Part 00055, 1,241,934 rows"
     },
     {
       "rel": "item",
       "href": "./items/00056.json",
       "type": "application/geo+json",
-      "title": "Part 00056, 1,231,169 rows"
+      "title": "Part 00056, 1,231,197 rows"
     },
     {
       "rel": "item",
       "href": "./items/00057.json",
       "type": "application/geo+json",
-      "title": "Part 00057, 1,221,772 rows"
+      "title": "Part 00057, 1,257,884 rows"
     },
     {
       "rel": "item",
       "href": "./items/00058.json",
       "type": "application/geo+json",
-      "title": "Part 00058, 1,217,400 rows"
+      "title": "Part 00058, 1,226,701 rows"
     },
     {
       "rel": "item",
       "href": "./items/00059.json",
       "type": "application/geo+json",
-      "title": "Part 00059, 1,214,117 rows"
+      "title": "Part 00059, 1,220,700 rows"
     },
     {
       "rel": "item",
       "href": "./items/00060.json",
       "type": "application/geo+json",
-      "title": "Part 00060, 1,213,308 rows"
+      "title": "Part 00060, 1,197,306 rows"
     },
     {
       "rel": "item",
       "href": "./items/00061.json",
       "type": "application/geo+json",
-      "title": "Part 00061, 1,209,695 rows"
+      "title": "Part 00061, 1,222,148 rows"
     },
     {
       "rel": "item",
       "href": "./items/00062.json",
       "type": "application/geo+json",
-      "title": "Part 00062, 1,193,753 rows"
+      "title": "Part 00062, 1,213,032 rows"
     },
     {
       "rel": "item",
       "href": "./items/00063.json",
       "type": "application/geo+json",
-      "title": "Part 00063, 1,203,840 rows"
+      "title": "Part 00063, 1,203,421 rows"
     }
   ]
 }

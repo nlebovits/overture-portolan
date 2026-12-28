@@ -7,45 +7,45 @@
   "id": "00122",
   "collection": "building",
   "bbox": [
-    -1.9463714361190796,
-    44.20703887939453,
-    -0.26146697998046875,
-    47.84359359741211
+    -1.8901060819625854,
+    44.7834587097168,
+    -0.18928727507591248,
+    48.069091796875
   ],
   "geometry": {
     "coordinates": [
       [
         [
-          -1.9463714361190796,
-          44.20703887939453
+          -1.8901060819625854,
+          44.7834587097168
         ],
         [
-          -0.26146697998046875,
-          44.20703887939453
+          -0.18928727507591248,
+          44.7834587097168
         ],
         [
-          -0.26146697998046875,
-          47.84359359741211
+          -0.18928727507591248,
+          48.069091796875
         ],
         [
-          -1.9463714361190796,
-          47.84359359741211
+          -1.8901060819625854,
+          48.069091796875
         ],
         [
-          -1.9463714361190796,
-          44.20703887939453
+          -1.8901060819625854,
+          44.7834587097168
         ]
       ]
     ],
     "type": "Polygon"
   },
   "properties": {
-    "datetime": "2026-11-18T00:00:00Z",
-    "table:row_count": 4959001
+    "datetime": "2026-12-16T00:00:00Z",
+    "table:row_count": 4910695
   },
   "assets": {
     "data": {
-      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=buildings/type=building/part-00122-93bc54f6-c4c0-54dc-87bd-b66564763bca-c000.zstd.parquet",
+      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-12-16.0/theme=buildings/type=building/part-00122-8c6269c4-8a3c-5da8-9301-1f08aa9caf51-c000.zstd.parquet",
       "type": "application/vnd.apache.parquet",
       "roles": [
         "data"
@@ -53,7 +53,7 @@
       "title": "GeoParquet part 00122",
       "alternate": {
         "s3": {
-          "href": "s3://overturemaps-us-west-2/release/2026-11-18.0/theme=buildings/type=building/part-00122-93bc54f6-c4c0-54dc-87bd-b66564763bca-c000.zstd.parquet",
+          "href": "s3://overturemaps-us-west-2/release/2026-12-16.0/theme=buildings/type=building/part-00122-8c6269c4-8a3c-5da8-9301-1f08aa9caf51-c000.zstd.parquet",
           "title": "S3, us-west-2, no credentials needed"
         }
       }

@@ -7,8 +7,8 @@
   "id": "00121",
   "collection": "segment",
   "bbox": [
-    121.18476104736328,
-    23.114919662475586,
+    121.15154266357422,
+    23.075029373168945,
     135.4225616455078,
     35.116851806640625
   ],
@@ -16,36 +16,36 @@
     "coordinates": [
       [
         [
-          121.18476104736328,
-          23.114919662475586
+          121.15154266357422,
+          23.075029373168945
         ],
         [
           135.4225616455078,
-          23.114919662475586
+          23.075029373168945
         ],
         [
           135.4225616455078,
           35.116851806640625
         ],
         [
-          121.18476104736328,
+          121.15154266357422,
           35.116851806640625
         ],
         [
-          121.18476104736328,
-          23.114919662475586
+          121.15154266357422,
+          23.075029373168945
         ]
       ]
     ],
     "type": "Polygon"
   },
   "properties": {
-    "datetime": "2026-11-18T00:00:00Z",
-    "table:row_count": 2796779
+    "datetime": "2026-12-16T00:00:00Z",
+    "table:row_count": 2871923
   },
   "assets": {
     "data": {
-      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00121-b06f7429-b33a-5e83-b796-2e947dc84417-c000.zstd.parquet",
+      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-12-16.0/theme=transportation/type=segment/part-00121-2af6da15-1f44-5cee-8f32-9eaac53ce6c9-c000.zstd.parquet",
       "type": "application/vnd.apache.parquet",
       "roles": [
         "data"
@@ -53,7 +53,7 @@
       "title": "GeoParquet part 00121",
       "alternate": {
         "s3": {
-          "href": "s3://overturemaps-us-west-2/release/2026-11-18.0/theme=transportation/type=segment/part-00121-b06f7429-b33a-5e83-b796-2e947dc84417-c000.zstd.parquet",
+          "href": "s3://overturemaps-us-west-2/release/2026-12-16.0/theme=transportation/type=segment/part-00121-2af6da15-1f44-5cee-8f32-9eaac53ce6c9-c000.zstd.parquet",
           "title": "S3, us-west-2, no credentials needed"
         }
       }

@@ -4,7 +4,7 @@
 > the agent guide inside each collection. Those carry the measured row counts,
 > the access patterns, and queries that have been run.
 
-The Overture Maps `places` theme, release `2026-11-18.0`.
+The Overture Maps `places` theme, release `2026-12-16.0`.
 
 - [place](place/README.md)
 

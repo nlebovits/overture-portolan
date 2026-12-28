@@ -7,45 +7,45 @@
   "id": "00009",
   "collection": "connector",
   "bbox": [
-    -70.73310852050781,
-    -12.70846939086914,
-    10.806802749633789,
-    28.11277198791504
+    -70.94866943359375,
+    -12.898665428161621,
+    10.757129669189453,
+    27.972776412963867
   ],
   "geometry": {
     "coordinates": [
       [
         [
-          -70.73310852050781,
-          -12.70846939086914
+          -70.94866943359375,
+          -12.898665428161621
         ],
         [
-          10.806802749633789,
-          -12.70846939086914
+          10.757129669189453,
+          -12.898665428161621
         ],
         [
-          10.806802749633789,
-          28.11277198791504
+          10.757129669189453,
+          27.972776412963867
         ],
         [
-          -70.73310852050781,
-          28.11277198791504
+          -70.94866943359375,
+          27.972776412963867
         ],
         [
-          -70.73310852050781,
-          -12.70846939086914
+          -70.94866943359375,
+          -12.898665428161621
         ]
       ]
     ],
     "type": "Polygon"
   },
   "properties": {
-    "datetime": "2026-11-18T00:00:00Z",
-    "table:row_count": 13304848
+    "datetime": "2026-12-16T00:00:00Z",
+    "table:row_count": 13362404
   },
   "assets": {
     "data": {
-      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=connector/part-00009-93abef72-4ce0-5b3d-8fba-748b05797e25-c000.zstd.parquet",
+      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-12-16.0/theme=transportation/type=connector/part-00009-9c95cb4a-89dc-5896-b560-3d9bf6acf7d0-c000.zstd.parquet",
       "type": "application/vnd.apache.parquet",
       "roles": [
         "data"
@@ -53,7 +53,7 @@
       "title": "GeoParquet part 00009",
       "alternate": {
         "s3": {
-          "href": "s3://overturemaps-us-west-2/release/2026-11-18.0/theme=transportation/type=connector/part-00009-93abef72-4ce0-5b3d-8fba-748b05797e25-c000.zstd.parquet",
+          "href": "s3://overturemaps-us-west-2/release/2026-12-16.0/theme=transportation/type=connector/part-00009-9c95cb4a-89dc-5896-b560-3d9bf6acf7d0-c000.zstd.parquet",
           "title": "S3, us-west-2, no credentials needed"
         }
       }

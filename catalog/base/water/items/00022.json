@@ -7,45 +7,45 @@
   "id": "00022",
   "collection": "water",
   "bbox": [
-    6.971199989318848,
-    47.74905776977539,
-    15.796045303344727,
-    53.28519058227539
+    6.834334373474121,
+    47.964759826660156,
+    15.769049644470215,
+    53.354122161865234
   ],
   "geometry": {
     "coordinates": [
       [
         [
-          6.971199989318848,
-          47.74905776977539
+          6.834334373474121,
+          47.964759826660156
         ],
         [
-          15.796045303344727,
-          47.74905776977539
+          15.769049644470215,
+          47.964759826660156
         ],
         [
-          15.796045303344727,
-          53.28519058227539
+          15.769049644470215,
+          53.354122161865234
         ],
         [
-          6.971199989318848,
-          53.28519058227539
+          6.834334373474121,
+          53.354122161865234
         ],
         [
-          6.971199989318848,
-          47.74905776977539
+          6.834334373474121,
+          47.964759826660156
         ]
       ]
     ],
     "type": "Polygon"
   },
   "properties": {
-    "datetime": "2026-11-18T00:00:00Z",
-    "table:row_count": 2066532
+    "datetime": "2026-12-16T00:00:00Z",
+    "table:row_count": 2098616
   },
   "assets": {
     "data": {
-      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=base/type=water/part-00022-90d9e58e-55b6-53a4-8ec1-2198da6d3cf0-c000.zstd.parquet",
+      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-12-16.0/theme=base/type=water/part-00022-3f2a9096-0f9c-5e76-a012-01c5c6628eb1-c000.zstd.parquet",
       "type": "application/vnd.apache.parquet",
       "roles": [
         "data"
@@ -53,7 +53,7 @@
       "title": "GeoParquet part 00022",
       "alternate": {
         "s3": {
-          "href": "s3://overturemaps-us-west-2/release/2026-11-18.0/theme=base/type=water/part-00022-90d9e58e-55b6-53a4-8ec1-2198da6d3cf0-c000.zstd.parquet",
+          "href": "s3://overturemaps-us-west-2/release/2026-12-16.0/theme=base/type=water/part-00022-3f2a9096-0f9c-5e76-a012-01c5c6628eb1-c000.zstd.parquet",
           "title": "S3, us-west-2, no credentials needed"
         }
       }
