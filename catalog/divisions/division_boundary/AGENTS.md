@@ -8,7 +8,7 @@ does not belong in this file.
 
 ## Overview
 
-Overture Maps `divisions` theme, `division_boundary` type, release `2026-11-18.0`.
+Overture Maps `divisions` theme, `division_boundary` type, release `2026-12-16.0`.
 1 GeoParquet parts holding 87,523 rows. Geometry is WKB in EPSG:4326.
 
 This catalog holds metadata only. Every `data` asset href points at
@@ -22,7 +22,7 @@ partition-aware reader, and DuckDB is one:
 ```sql
 INSTALL spatial; LOAD spatial;
 SELECT count(*) AS rows
-FROM read_parquet('s3://overturemaps-us-west-2/release/2026-11-18.0/theme=divisions/type=division_boundary/*.parquet');
+FROM read_parquet('s3://overturemaps-us-west-2/release/2026-12-16.0/theme=divisions/type=division_boundary/*.parquet');
 ```
 
 Over plain HTTPS, address one part at a time. A glob cannot expand over HTTPS,
@@ -30,7 +30,7 @@ because expansion needs a directory listing:
 
 ```sql
 SELECT count(*) AS rows
-FROM read_parquet('https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=divisions/type=division_boundary/part-00000-a2260e87-bd53-5c65-bc03-25c966f55491-c000.zstd.parquet');
+FROM read_parquet('https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-12-16.0/theme=divisions/type=division_boundary/part-00000-8be416e0-d1e7-5a3e-9fc5-84e440db41e9-c000.zstd.parquet');
 ```
 
 ## The Bbox Column Is the Fast Path
@@ -41,7 +41,7 @@ row groups without decoding geometry.
 
 ```sql
 SELECT count(*) AS rows
-FROM read_parquet('s3://overturemaps-us-west-2/release/2026-11-18.0/theme=divisions/type=division_boundary/*.parquet')
+FROM read_parquet('s3://overturemaps-us-west-2/release/2026-12-16.0/theme=divisions/type=division_boundary/*.parquet')
 WHERE bbox.xmin BETWEEN -0.6 AND 0.4
   AND bbox.ymin BETWEEN 51.2 AND 51.8;
 ```

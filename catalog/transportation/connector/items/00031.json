@@ -7,8 +7,8 @@
   "id": "00031",
   "collection": "connector",
   "bbox": [
-    130.48924255371094,
-    25.813093185424805,
+    130.4409637451172,
+    24.808080673217773,
     180.0,
     77.10956573486328
   ],
@@ -16,36 +16,36 @@
     "coordinates": [
       [
         [
-          130.48924255371094,
-          25.813093185424805
+          130.4409637451172,
+          24.808080673217773
         ],
         [
           180.0,
-          25.813093185424805
+          24.808080673217773
         ],
         [
           180.0,
           77.10956573486328
         ],
         [
-          130.48924255371094,
+          130.4409637451172,
           77.10956573486328
         ],
         [
-          130.48924255371094,
-          25.813093185424805
+          130.4409637451172,
+          24.808080673217773
         ]
       ]
     ],
     "type": "Polygon"
   },
   "properties": {
-    "datetime": "2026-11-18T00:00:00Z",
-    "table:row_count": 13321460
+    "datetime": "2026-12-16T00:00:00Z",
+    "table:row_count": 13449358
   },
   "assets": {
     "data": {
-      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=connector/part-00031-6acaa3b2-ca66-5a8a-8b55-f9f85591e511-c000.zstd.parquet",
+      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-12-16.0/theme=transportation/type=connector/part-00031-a676e5ff-1a96-586e-9ef4-720754d3f84b-c000.zstd.parquet",
       "type": "application/vnd.apache.parquet",
       "roles": [
         "data"
@@ -53,7 +53,7 @@
       "title": "GeoParquet part 00031",
       "alternate": {
         "s3": {
-          "href": "s3://overturemaps-us-west-2/release/2026-11-18.0/theme=transportation/type=connector/part-00031-6acaa3b2-ca66-5a8a-8b55-f9f85591e511-c000.zstd.parquet",
+          "href": "s3://overturemaps-us-west-2/release/2026-12-16.0/theme=transportation/type=connector/part-00031-a676e5ff-1a96-586e-9ef4-720754d3f84b-c000.zstd.parquet",
           "title": "S3, us-west-2, no credentials needed"
         }
       }

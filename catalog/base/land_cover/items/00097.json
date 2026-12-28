@@ -7,32 +7,32 @@
   "id": "00097",
   "collection": "land_cover",
   "bbox": [
-    19.551660537719727,
+    21.093547821044922,
     44.303340911865234,
-    29.801637649536133,
+    30.896366119384766,
     51.2834587097168
   ],
   "geometry": {
     "coordinates": [
       [
         [
-          19.551660537719727,
+          21.093547821044922,
           44.303340911865234
         ],
         [
-          29.801637649536133,
+          30.896366119384766,
           44.303340911865234
         ],
         [
-          29.801637649536133,
+          30.896366119384766,
           51.2834587097168
         ],
         [
-          19.551660537719727,
+          21.093547821044922,
           51.2834587097168
         ],
         [
-          19.551660537719727,
+          21.093547821044922,
           44.303340911865234
         ]
       ]
@@ -40,12 +40,12 @@
     "type": "Polygon"
   },
   "properties": {
-    "datetime": "2026-11-18T00:00:00Z",
-    "table:row_count": 976566
+    "datetime": "2026-12-16T00:00:00Z",
+    "table:row_count": 950042
   },
   "assets": {
     "data": {
-      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=base/type=land_cover/part-00097-3cc9a9e1-e806-5e7e-bb51-36c97c1a1f78-c000.zstd.parquet",
+      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-12-16.0/theme=base/type=land_cover/part-00097-d22ad0d3-9a1e-5e44-ba97-4c1cb7d7c395-c000.zstd.parquet",
       "type": "application/vnd.apache.parquet",
       "roles": [
         "data"
@@ -53,7 +53,7 @@
       "title": "GeoParquet part 00097",
       "alternate": {
         "s3": {
-          "href": "s3://overturemaps-us-west-2/release/2026-11-18.0/theme=base/type=land_cover/part-00097-3cc9a9e1-e806-5e7e-bb51-36c97c1a1f78-c000.zstd.parquet",
+          "href": "s3://overturemaps-us-west-2/release/2026-12-16.0/theme=base/type=land_cover/part-00097-d22ad0d3-9a1e-5e44-ba97-4c1cb7d7c395-c000.zstd.parquet",
           "title": "S3, us-west-2, no credentials needed"
         }
       }

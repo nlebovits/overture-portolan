@@ -8,44 +8,44 @@
   "collection": "segment",
   "bbox": [
     130.98590087890625,
-    31.335527420043945,
+    29.804996490478516,
     139.76852416992188,
-    35.69652557373047
+    35.685890197753906
   ],
   "geometry": {
     "coordinates": [
       [
         [
           130.98590087890625,
-          31.335527420043945
+          29.804996490478516
         ],
         [
           139.76852416992188,
-          31.335527420043945
+          29.804996490478516
         ],
         [
           139.76852416992188,
-          35.69652557373047
+          35.685890197753906
         ],
         [
           130.98590087890625,
-          35.69652557373047
+          35.685890197753906
         ],
         [
           130.98590087890625,
-          31.335527420043945
+          29.804996490478516
         ]
       ]
     ],
     "type": "Polygon"
   },
   "properties": {
-    "datetime": "2026-11-18T00:00:00Z",
-    "table:row_count": 2753723
+    "datetime": "2026-12-16T00:00:00Z",
+    "table:row_count": 2839790
   },
   "assets": {
     "data": {
-      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00124-0b06fb0c-fbfb-5292-9b6a-51c563311c1b-c000.zstd.parquet",
+      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-12-16.0/theme=transportation/type=segment/part-00124-0cb36d60-1e9d-51ce-b79e-e90b0ed6fe21-c000.zstd.parquet",
       "type": "application/vnd.apache.parquet",
       "roles": [
         "data"
@@ -53,7 +53,7 @@
       "title": "GeoParquet part 00124",
       "alternate": {
         "s3": {
-          "href": "s3://overturemaps-us-west-2/release/2026-11-18.0/theme=transportation/type=segment/part-00124-0b06fb0c-fbfb-5292-9b6a-51c563311c1b-c000.zstd.parquet",
+          "href": "s3://overturemaps-us-west-2/release/2026-12-16.0/theme=transportation/type=segment/part-00124-0cb36d60-1e9d-51ce-b79e-e90b0ed6fe21-c000.zstd.parquet",
           "title": "S3, us-west-2, no credentials needed"
         }
       }

@@ -8,44 +8,44 @@
   "collection": "division_area",
   "bbox": [
     16.333520889282227,
-    -50.21872329711914,
-    77.8495101928711,
-    54.717041015625
+    -47.17884063720703,
+    63.33327102661133,
+    52.81937789916992
   ],
   "geometry": {
     "coordinates": [
       [
         [
           16.333520889282227,
-          -50.21872329711914
+          -47.17884063720703
         ],
         [
-          77.8495101928711,
-          -50.21872329711914
+          63.33327102661133,
+          -47.17884063720703
         ],
         [
-          77.8495101928711,
-          54.717041015625
-        ],
-        [
-          16.333520889282227,
-          54.717041015625
+          63.33327102661133,
+          52.81937789916992
         ],
         [
           16.333520889282227,
-          -50.21872329711914
+          52.81937789916992
+        ],
+        [
+          16.333520889282227,
+          -47.17884063720703
         ]
       ]
     ],
     "type": "Polygon"
   },
   "properties": {
-    "datetime": "2026-11-18T00:00:00Z",
-    "table:row_count": 130006
+    "datetime": "2026-12-16T00:00:00Z",
+    "table:row_count": 127664
   },
   "assets": {
     "data": {
-      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=divisions/type=division_area/part-00004-d50b22e8-2bf2-5f66-838f-daddc1017bc1-c000.zstd.parquet",
+      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-12-16.0/theme=divisions/type=division_area/part-00004-5430eb6c-eaa9-580c-82b6-f100ad3629a1-c000.zstd.parquet",
       "type": "application/vnd.apache.parquet",
       "roles": [
         "data"
@@ -53,7 +53,7 @@
       "title": "GeoParquet part 00004",
       "alternate": {
         "s3": {
-          "href": "s3://overturemaps-us-west-2/release/2026-11-18.0/theme=divisions/type=division_area/part-00004-d50b22e8-2bf2-5f66-838f-daddc1017bc1-c000.zstd.parquet",
+          "href": "s3://overturemaps-us-west-2/release/2026-12-16.0/theme=divisions/type=division_area/part-00004-5430eb6c-eaa9-580c-82b6-f100ad3629a1-c000.zstd.parquet",
           "title": "S3, us-west-2, no credentials needed"
         }
       }

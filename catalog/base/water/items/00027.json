@@ -7,45 +7,45 @@
   "id": "00027",
   "collection": "water",
   "bbox": [
-    103.61454772949219,
-    15.49235725402832,
+    103.12641906738281,
+    14.99949836730957,
     180.0,
-    40.95096969604492
+    41.27988052368164
   ],
   "geometry": {
     "coordinates": [
       [
         [
-          103.61454772949219,
-          15.49235725402832
+          103.12641906738281,
+          14.99949836730957
         ],
         [
           180.0,
-          15.49235725402832
+          14.99949836730957
         ],
         [
           180.0,
-          40.95096969604492
+          41.27988052368164
         ],
         [
-          103.61454772949219,
-          40.95096969604492
+          103.12641906738281,
+          41.27988052368164
         ],
         [
-          103.61454772949219,
-          15.49235725402832
+          103.12641906738281,
+          14.99949836730957
         ]
       ]
     ],
     "type": "Polygon"
   },
   "properties": {
-    "datetime": "2026-11-18T00:00:00Z",
-    "table:row_count": 2034290
+    "datetime": "2026-12-16T00:00:00Z",
+    "table:row_count": 2112810
   },
   "assets": {
     "data": {
-      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=base/type=water/part-00027-53ee8361-ab07-518a-a8da-e78c3e846bdd-c000.zstd.parquet",
+      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-12-16.0/theme=base/type=water/part-00027-bc78d343-6e9d-56b2-af11-3dc62bbc527c-c000.zstd.parquet",
       "type": "application/vnd.apache.parquet",
       "roles": [
         "data"
@@ -53,7 +53,7 @@
       "title": "GeoParquet part 00027",
       "alternate": {
         "s3": {
-          "href": "s3://overturemaps-us-west-2/release/2026-11-18.0/theme=base/type=water/part-00027-53ee8361-ab07-518a-a8da-e78c3e846bdd-c000.zstd.parquet",
+          "href": "s3://overturemaps-us-west-2/release/2026-12-16.0/theme=base/type=water/part-00027-bc78d343-6e9d-56b2-af11-3dc62bbc527c-c000.zstd.parquet",
           "title": "S3, us-west-2, no credentials needed"
         }
       }

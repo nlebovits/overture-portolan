@@ -7,16 +7,16 @@
   "id": "00271",
   "collection": "building",
   "bbox": [
-    80.24960327148438,
+    80.25067901611328,
     5.7741241455078125,
     81.87751770019531,
-    9.47576904296875
+    9.602494239807129
   ],
   "geometry": {
     "coordinates": [
       [
         [
-          80.24960327148438,
+          80.25067901611328,
           5.7741241455078125
         ],
         [
@@ -25,14 +25,14 @@
         ],
         [
           81.87751770019531,
-          9.47576904296875
+          9.602494239807129
         ],
         [
-          80.24960327148438,
-          9.47576904296875
+          80.25067901611328,
+          9.602494239807129
         ],
         [
-          80.24960327148438,
+          80.25067901611328,
           5.7741241455078125
         ]
       ]
@@ -40,12 +40,12 @@
     "type": "Polygon"
   },
   "properties": {
-    "datetime": "2026-11-18T00:00:00Z",
-    "table:row_count": 4977502
+    "datetime": "2026-12-16T00:00:00Z",
+    "table:row_count": 4981070
   },
   "assets": {
     "data": {
-      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=buildings/type=building/part-00271-a789ce74-99a2-57d6-806a-ee4ba0428333-c000.zstd.parquet",
+      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-12-16.0/theme=buildings/type=building/part-00271-5001eca6-5f42-5c7c-93bc-c18abede98c4-c000.zstd.parquet",
       "type": "application/vnd.apache.parquet",
       "roles": [
         "data"
@@ -53,7 +53,7 @@
       "title": "GeoParquet part 00271",
       "alternate": {
         "s3": {
-          "href": "s3://overturemaps-us-west-2/release/2026-11-18.0/theme=buildings/type=building/part-00271-a789ce74-99a2-57d6-806a-ee4ba0428333-c000.zstd.parquet",
+          "href": "s3://overturemaps-us-west-2/release/2026-12-16.0/theme=buildings/type=building/part-00271-5001eca6-5f42-5c7c-93bc-c18abede98c4-c000.zstd.parquet",
           "title": "S3, us-west-2, no credentials needed"
         }
       }

@@ -40,12 +40,12 @@
     "type": "Polygon"
   },
   "properties": {
-    "datetime": "2026-11-18T00:00:00Z",
-    "table:row_count": 10000019
+    "datetime": "2026-12-16T00:00:00Z",
+    "table:row_count": 10120693
   },
   "assets": {
     "data": {
-      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=base/type=infrastructure/part-00014-962c9ed3-0557-5e6c-a0ac-037003d6bddf-c000.zstd.parquet",
+      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-12-16.0/theme=base/type=infrastructure/part-00014-8d150a44-b11e-518d-a023-6a5f4392c596-c000.zstd.parquet",
       "type": "application/vnd.apache.parquet",
       "roles": [
         "data"
@@ -53,7 +53,7 @@
       "title": "GeoParquet part 00014",
       "alternate": {
         "s3": {
-          "href": "s3://overturemaps-us-west-2/release/2026-11-18.0/theme=base/type=infrastructure/part-00014-962c9ed3-0557-5e6c-a0ac-037003d6bddf-c000.zstd.parquet",
+          "href": "s3://overturemaps-us-west-2/release/2026-12-16.0/theme=base/type=infrastructure/part-00014-8d150a44-b11e-518d-a023-6a5f4392c596-c000.zstd.parquet",
           "title": "S3, us-west-2, no credentials needed"
         }
       }

@@ -7,45 +7,45 @@
   "id": "00098",
   "collection": "segment",
   "bbox": [
-    72.19241333007812,
-    5.9352707862854,
-    80.58744812011719,
-    12.515100479125977
+    72.77384185791016,
+    10.758505821228027,
+    79.7342529296875,
+    15.578255653381348
   ],
   "geometry": {
     "coordinates": [
       [
         [
-          72.19241333007812,
-          5.9352707862854
+          72.77384185791016,
+          10.758505821228027
         ],
         [
-          80.58744812011719,
-          5.9352707862854
+          79.7342529296875,
+          10.758505821228027
         ],
         [
-          80.58744812011719,
-          12.515100479125977
+          79.7342529296875,
+          15.578255653381348
         ],
         [
-          72.19241333007812,
-          12.515100479125977
+          72.77384185791016,
+          15.578255653381348
         ],
         [
-          72.19241333007812,
-          5.9352707862854
+          72.77384185791016,
+          10.758505821228027
         ]
       ]
     ],
     "type": "Polygon"
   },
   "properties": {
-    "datetime": "2026-11-18T00:00:00Z",
-    "table:row_count": 2763365
+    "datetime": "2026-12-16T00:00:00Z",
+    "table:row_count": 2744097
   },
   "assets": {
     "data": {
-      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00098-c5f802ab-703b-58f2-bdbf-076a576161d2-c000.zstd.parquet",
+      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-12-16.0/theme=transportation/type=segment/part-00098-6bec2acd-94c5-5d6c-827d-a54032afe7a2-c000.zstd.parquet",
       "type": "application/vnd.apache.parquet",
       "roles": [
         "data"
@@ -53,7 +53,7 @@
       "title": "GeoParquet part 00098",
       "alternate": {
         "s3": {
-          "href": "s3://overturemaps-us-west-2/release/2026-11-18.0/theme=transportation/type=segment/part-00098-c5f802ab-703b-58f2-bdbf-076a576161d2-c000.zstd.parquet",
+          "href": "s3://overturemaps-us-west-2/release/2026-12-16.0/theme=transportation/type=segment/part-00098-6bec2acd-94c5-5d6c-827d-a54032afe7a2-c000.zstd.parquet",
           "title": "S3, us-west-2, no credentials needed"
         }
       }

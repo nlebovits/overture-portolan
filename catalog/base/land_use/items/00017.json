@@ -7,32 +7,32 @@
   "id": "00017",
   "collection": "land_use",
   "bbox": [
-    10.891181945800781,
+    10.89162540435791,
     41.85763931274414,
-    28.667482376098633,
+    28.354629516601562,
     46.11738586425781
   ],
   "geometry": {
     "coordinates": [
       [
         [
-          10.891181945800781,
+          10.89162540435791,
           41.85763931274414
         ],
         [
-          28.667482376098633,
+          28.354629516601562,
           41.85763931274414
         ],
         [
-          28.667482376098633,
+          28.354629516601562,
           46.11738586425781
         ],
         [
-          10.891181945800781,
+          10.89162540435791,
           46.11738586425781
         ],
         [
-          10.891181945800781,
+          10.89162540435791,
           41.85763931274414
         ]
       ]
@@ -40,12 +40,12 @@
     "type": "Polygon"
   },
   "properties": {
-    "datetime": "2026-11-18T00:00:00Z",
-    "table:row_count": 1805907
+    "datetime": "2026-12-16T00:00:00Z",
+    "table:row_count": 1791066
   },
   "assets": {
     "data": {
-      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=base/type=land_use/part-00017-7c252c21-86b7-5e1b-bd62-793455a818d0-c000.zstd.parquet",
+      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-12-16.0/theme=base/type=land_use/part-00017-67757ec7-559d-53e1-a97a-0ed30dd6cb06-c000.zstd.parquet",
       "type": "application/vnd.apache.parquet",
       "roles": [
         "data"
@@ -53,7 +53,7 @@
       "title": "GeoParquet part 00017",
       "alternate": {
         "s3": {
-          "href": "s3://overturemaps-us-west-2/release/2026-11-18.0/theme=base/type=land_use/part-00017-7c252c21-86b7-5e1b-bd62-793455a818d0-c000.zstd.parquet",
+          "href": "s3://overturemaps-us-west-2/release/2026-12-16.0/theme=base/type=land_use/part-00017-67757ec7-559d-53e1-a97a-0ed30dd6cb06-c000.zstd.parquet",
           "title": "S3, us-west-2, no credentials needed"
         }
       }

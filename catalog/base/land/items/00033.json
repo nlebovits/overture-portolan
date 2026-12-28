@@ -8,44 +8,44 @@
   "collection": "land",
   "bbox": [
     8.60421085357666,
-    3.616518020629883,
-    31.844072341918945,
-    40.47502136230469
+    3.831284284591675,
+    31.46156883239746,
+    40.725669860839844
   ],
   "geometry": {
     "coordinates": [
       [
         [
           8.60421085357666,
-          3.616518020629883
+          3.831284284591675
         ],
         [
-          31.844072341918945,
-          3.616518020629883
+          31.46156883239746,
+          3.831284284591675
         ],
         [
-          31.844072341918945,
-          40.47502136230469
-        ],
-        [
-          8.60421085357666,
-          40.47502136230469
+          31.46156883239746,
+          40.725669860839844
         ],
         [
           8.60421085357666,
-          3.616518020629883
+          40.725669860839844
+        ],
+        [
+          8.60421085357666,
+          3.831284284591675
         ]
       ]
     ],
     "type": "Polygon"
   },
   "properties": {
-    "datetime": "2026-11-18T00:00:00Z",
-    "table:row_count": 1220280
+    "datetime": "2026-12-16T00:00:00Z",
+    "table:row_count": 1223892
   },
   "assets": {
     "data": {
-      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=base/type=land/part-00033-f500a9db-8e36-5457-aba4-261aa4c347e0-c000.zstd.parquet",
+      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-12-16.0/theme=base/type=land/part-00033-45a09dc9-0d1e-52eb-a307-74f2f9ef67be-c000.zstd.parquet",
       "type": "application/vnd.apache.parquet",
       "roles": [
         "data"
@@ -53,7 +53,7 @@
       "title": "GeoParquet part 00033",
       "alternate": {
         "s3": {
-          "href": "s3://overturemaps-us-west-2/release/2026-11-18.0/theme=base/type=land/part-00033-f500a9db-8e36-5457-aba4-261aa4c347e0-c000.zstd.parquet",
+          "href": "s3://overturemaps-us-west-2/release/2026-12-16.0/theme=base/type=land/part-00033-45a09dc9-0d1e-52eb-a307-74f2f9ef67be-c000.zstd.parquet",
           "title": "S3, us-west-2, no credentials needed"
         }
       }

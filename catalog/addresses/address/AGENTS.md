@@ -8,8 +8,8 @@ does not belong in this file.
 
 ## Overview
 
-Overture Maps `addresses` theme, `address` type, release `2026-11-18.0`.
-64 GeoParquet parts holding 475,239,461 rows. Geometry is WKB in EPSG:4326.
+Overture Maps `addresses` theme, `address` type, release `2026-12-16.0`.
+64 GeoParquet parts holding 475,287,173 rows. Geometry is WKB in EPSG:4326.
 
 This catalog holds metadata only. Every `data` asset href points at
 `overturemaps-us-west-2`, which Overture hosts and which needs no credentials.
@@ -22,7 +22,7 @@ partition-aware reader, and DuckDB is one:
 ```sql
 INSTALL spatial; LOAD spatial;
 SELECT count(*) AS rows
-FROM read_parquet('s3://overturemaps-us-west-2/release/2026-11-18.0/theme=addresses/type=address/*.parquet');
+FROM read_parquet('s3://overturemaps-us-west-2/release/2026-12-16.0/theme=addresses/type=address/*.parquet');
 ```
 
 Over plain HTTPS, address one part at a time. A glob cannot expand over HTTPS,
@@ -30,7 +30,7 @@ because expansion needs a directory listing:
 
 ```sql
 SELECT count(*) AS rows
-FROM read_parquet('https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=addresses/type=address/part-00000-fd204815-5a7b-5469-b58f-e9ee166d1edc-c000.zstd.parquet');
+FROM read_parquet('https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-12-16.0/theme=addresses/type=address/part-00000-d67a370f-55af-5e48-bf81-292accabac25-c000.zstd.parquet');
 ```
 
 ## The Bbox Column Is the Fast Path
@@ -41,19 +41,19 @@ row groups without decoding geometry.
 
 ```sql
 SELECT count(*) AS rows
-FROM read_parquet('s3://overturemaps-us-west-2/release/2026-11-18.0/theme=addresses/type=address/*.parquet')
+FROM read_parquet('s3://overturemaps-us-west-2/release/2026-12-16.0/theme=addresses/type=address/*.parquet')
 WHERE bbox.xmin BETWEEN -0.6 AND 0.4
   AND bbox.ymin BETWEEN 51.2 AND 51.8;
 ```
 
 A query that calls `ST_Intersects` without a bbox filter first reads every
-geometry in 475,239,461 rows.
+geometry in 475,287,173 rows.
 
 ## Row Groups
 
 Parts hold 256 to
 256 row groups. The largest holds
-49,669 rows, which is inside
+52,600 rows, which is inside
 the 150,000 cap Portolan sets, so range reads stay small.
 
 ## Schema and Field Notes

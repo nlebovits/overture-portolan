@@ -7,45 +7,45 @@
   "id": "00058",
   "collection": "land_cover",
   "bbox": [
-    -1.3251901865005493,
-    42.740272521972656,
-    8.215118408203125,
-    48.12138366699219
+    -3.1846835613250732,
+    43.09062194824219,
+    11.395155906677246,
+    51.22956466674805
   ],
   "geometry": {
     "coordinates": [
       [
         [
-          -1.3251901865005493,
-          42.740272521972656
+          -3.1846835613250732,
+          43.09062194824219
         ],
         [
-          8.215118408203125,
-          42.740272521972656
+          11.395155906677246,
+          43.09062194824219
         ],
         [
-          8.215118408203125,
-          48.12138366699219
+          11.395155906677246,
+          51.22956466674805
         ],
         [
-          -1.3251901865005493,
-          48.12138366699219
+          -3.1846835613250732,
+          51.22956466674805
         ],
         [
-          -1.3251901865005493,
-          42.740272521972656
+          -3.1846835613250732,
+          43.09062194824219
         ]
       ]
     ],
     "type": "Polygon"
   },
   "properties": {
-    "datetime": "2026-11-18T00:00:00Z",
-    "table:row_count": 976872
+    "datetime": "2026-12-16T00:00:00Z",
+    "table:row_count": 962690
   },
   "assets": {
     "data": {
-      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=base/type=land_cover/part-00058-59a0598b-8a1d-59ca-882b-3d47afc90fa9-c000.zstd.parquet",
+      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-12-16.0/theme=base/type=land_cover/part-00058-6734a586-9abb-5f3e-8597-16bd973b7ec8-c000.zstd.parquet",
       "type": "application/vnd.apache.parquet",
       "roles": [
         "data"
@@ -53,7 +53,7 @@
       "title": "GeoParquet part 00058",
       "alternate": {
         "s3": {
-          "href": "s3://overturemaps-us-west-2/release/2026-11-18.0/theme=base/type=land_cover/part-00058-59a0598b-8a1d-59ca-882b-3d47afc90fa9-c000.zstd.parquet",
+          "href": "s3://overturemaps-us-west-2/release/2026-12-16.0/theme=base/type=land_cover/part-00058-6734a586-9abb-5f3e-8597-16bd973b7ec8-c000.zstd.parquet",
           "title": "S3, us-west-2, no credentials needed"
         }
       }

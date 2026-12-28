@@ -1,6 +1,6 @@
 # AGENTS.md — Buildings
 
-The Overture Maps `buildings` theme, release `2026-11-18.0`.
+The Overture Maps `buildings` theme, release `2026-12-16.0`.
 
 Collections here:
 

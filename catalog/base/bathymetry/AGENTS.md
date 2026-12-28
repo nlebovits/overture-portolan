@@ -8,7 +8,7 @@ does not belong in this file.
 
 ## Overview
 
-Overture Maps `base` theme, `bathymetry` type, release `2026-11-18.0`.
+Overture Maps `base` theme, `bathymetry` type, release `2026-12-16.0`.
 1 GeoParquet parts holding 407,277 rows. Geometry is WKB in EPSG:4326.
 
 This catalog holds metadata only. Every `data` asset href points at
@@ -22,7 +22,7 @@ partition-aware reader, and DuckDB is one:
 ```sql
 INSTALL spatial; LOAD spatial;
 SELECT count(*) AS rows
-FROM read_parquet('s3://overturemaps-us-west-2/release/2026-11-18.0/theme=base/type=bathymetry/*.parquet');
+FROM read_parquet('s3://overturemaps-us-west-2/release/2026-12-16.0/theme=base/type=bathymetry/*.parquet');
 ```
 
 Over plain HTTPS, address one part at a time. A glob cannot expand over HTTPS,
@@ -30,7 +30,7 @@ because expansion needs a directory listing:
 
 ```sql
 SELECT count(*) AS rows
-FROM read_parquet('https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=base/type=bathymetry/part-00000-2be34811-ad98-5e1e-aabf-d237d2b72ea4-c000.zstd.parquet');
+FROM read_parquet('https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-12-16.0/theme=base/type=bathymetry/part-00000-92734cf1-65e3-5a61-b36b-4cb149ec15c1-c000.zstd.parquet');
 ```
 
 ## The Bbox Column Is the Fast Path
@@ -41,7 +41,7 @@ row groups without decoding geometry.
 
 ```sql
 SELECT count(*) AS rows
-FROM read_parquet('s3://overturemaps-us-west-2/release/2026-11-18.0/theme=base/type=bathymetry/*.parquet')
+FROM read_parquet('s3://overturemaps-us-west-2/release/2026-12-16.0/theme=base/type=bathymetry/*.parquet')
 WHERE bbox.xmin BETWEEN -0.6 AND 0.4
   AND bbox.ymin BETWEEN 51.2 AND 51.8;
 ```
@@ -53,7 +53,7 @@ geometry in 407,277 rows.
 
 Parts hold 16 to
 16 row groups. The largest holds
-27,273 rows, which is inside
+27,692 rows, which is inside
 the 150,000 cap Portolan sets, so range reads stay small.
 
 ## Schema and Field Notes
